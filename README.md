@@ -85,3 +85,40 @@ Both shell scripts demonstrate practical knowledge of Bash scripting, Linux syst
 
 **Submitted by: Sanskriti**  
 **Roll Number: 2601730034**	
+#### Linux Command Outputs
+![Command Outputs](Screenshots/commands_output.png)
+
+---
+
+## Question 2: Shell Scripting & Automation
+
+### 1. System Information Report
+
+Created `sysinfo.sh` to generate a system information report containing:
+- Student name, roll number and current date.
+- CPU model and number of cores.
+- Total and used memory.
+- Top 3 processes by CPU usage.
+- Successful report generation message.
+
+Output: `ShellScripts/sysinfo_output.txt`
+
+### 2. Folder Backup Automation
+
+Created `backup.sh` to automate folder backups.
+
+Features:
+- Checks whether an argument is provided.
+- Validates whether the source folder exists.
+- Creates compressed `.tar.gz` backup archives.
+- Generates timestamp-based backup filenames.
+- Displays backup filename and file size.
+- Logs backup results in `backup.log`.
+
+Backup location: `~/DeveloperPortfolio_Backups/`
+
+### 3. Screenshots
+
+#### Backup Demonstration
+
+![Backup Demo](Screenshots/backup_demo.png)

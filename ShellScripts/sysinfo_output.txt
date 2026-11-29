@@ -1,0 +1,24 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Arpita
+Roll Number: 2601730094
+Date: Sun Nov 29 15:15:45 UTC 2026
+
+----------- CPU INFORMATION ------------
+CPU Model: Intel(R) Core(TM) 5 210H
+Number of Cores: 6
+
+----------- MEMORY INFORMATION ---------
+Total Memory: 7.6Gi
+Used Memory: 550Mi
+
+----------- TOP 3 PROCESSES ------------
+    PID COMMAND         %CPU
+      1 systemd          0.2
+     86 systemd-udevd    0.0
+    150 networkd-dispat  0.0
+
+==========================================
+Report generated successfully.
+==========================================
