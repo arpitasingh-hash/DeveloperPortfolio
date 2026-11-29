@@ -1,7 +1,7 @@
 # Question 2: Shell Scripting & Automation
 
-**Name:** Sanskriti  
-**Roll Number:** 2601730034  
+**Name:** Arpita Singh
+**Roll Number:** 2601730094
 **Course:** DeveloperPortfolio Assignment  
 **Operating System:** Ubuntu (WSL 2)
 
