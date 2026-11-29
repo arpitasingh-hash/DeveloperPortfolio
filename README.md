@@ -61,7 +61,6 @@ ShellScripts/
 ├── sysinfo_output.txt
 ├── backup.sh
 └── README.md
-
 Screenshots/
 └── backup_demo.png
 ```
@@ -83,8 +82,8 @@ Screenshots/
 
 Both shell scripts demonstrate practical knowledge of Bash scripting, Linux system commands, automation, file handling and backup management.
 
-**Submitted by: Sanskriti**  
-**Roll Number: 2601730034**	
+**Submitted by: Arpita Singh**
+**Roll Number: 2601730094**	
 #### Linux Command Outputs
 ![Command Outputs](Screenshots/commands_output.png)
 
@@ -122,3 +121,21 @@ Backup location: `~/DeveloperPortfolio_Backups/`
 #### Backup Demonstration
 
 ![Backup Demo](Screenshots/backup_demo.png)
+
+---
+
+## About Me
+
+I am Arpita Singh, a B.Tech Computer Science student interested in programming, Linux, Git, and software development.
+
+## Assignment Sections
+
+1. Linux Commands & System Documentation
+2. Shell Scripting & Automation
+3. GitHub Repository & API Interaction
+4. Personal Portfolio Website
+
+## Connect With Me
+
+- GitHub: https://github.com/arpitasingh-hash
+- LinkedIn: https://www.linkedin.com/in/arpita-s-272a18417/
